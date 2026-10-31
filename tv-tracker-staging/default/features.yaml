@@ -1,4 +1,4 @@
-version: "1.5"
+version: "1.6"
 namespace:
     key: default
     name: Default
@@ -62,6 +62,7 @@ flags:
       rollouts:
         - threshold:
             percentage: 100
+            value: true
     - key: passkey-registration
       name: Passkey Registration
       type: BOOLEAN_FLAG_TYPE
