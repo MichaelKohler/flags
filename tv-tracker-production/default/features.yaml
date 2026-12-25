@@ -1,4 +1,4 @@
-version: "1.5"
+version: "1.6"
 namespace:
     key: default
     name: Default
@@ -112,3 +112,7 @@ flags:
         - threshold:
             percentage: 100
             value: true
+    - key: recommendations
+      name: Recommendations
+      type: BOOLEAN_FLAG_TYPE
+      enabled: false
