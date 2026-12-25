@@ -76,3 +76,7 @@ flags:
       name: Recommendations
       type: BOOLEAN_FLAG_TYPE
       enabled: false
+      rollouts:
+        - threshold:
+            percentage: 100
+            value: true
